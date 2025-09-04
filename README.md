@@ -1,10 +1,10 @@
-AdDemoCalculator
-
+**AdDemoCalculator
+**
 This is a simple calculator app I built in Android Studio, extended with Google AdMob ads.
 The main goal wasn’t the calculator itself, but to show how ads can be integrated in a way that balances monetization and user experience.
 
-What’s inside
-
+**What’s inside
+**
 Banner ads → always visible at the bottom of the screen. Easy to reach with a thumb when holding the phone one-handed.
 
 Interstitial ads → gated, not after every action. For example, after a few calculations or after some time has passed, instead of every single click.
@@ -13,7 +13,8 @@ Rewarded ads → optional, the user can choose to watch one for an extra “bene
 
 Ad Inspector → included so it’s easy to debug/test ad delivery.
 
-Why I built it this way
+**Why I built it this way
+**
 
 When I first published apps years ago, I learned quickly that too many ads kills retention.
 So this time I made conscious choices:
